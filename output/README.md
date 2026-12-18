@@ -18,9 +18,9 @@ While I've attempted to make sure this gist automatically updates, the method us
 
 ### Meta
 
-Last updated: `2026-12-11T13:19:56.913Z` \
-[mcgeer/WastedBankSpace](https://github.com/mcgeer/WastedBankSpace) commit: `1cb3b285c995fb7f4229a172033fcb6020d445cf` \
-[Runelite/runelite](https://github.com/runelite/runelite) commit: `6402791f22aefd575b4534f4fe6452700cef4714` \
-[Makeshift/osrs-wasted-bank-space-tag-tab](https://github.com/Makeshift/osrs-wasted-bank-space-tag-tab) commit: `2b716e542d4245445345ce40d1314df9fda0bf73` \
-Total item count: 2319 \
+Last updated: `2026-12-18T03:42:10.018Z` \
+[mcgeer/WastedBankSpace](https://github.com/mcgeer/WastedBankSpace) commit: `1b5803bb189971151902f601dd71ecb5dec57499` \
+[Runelite/runelite](https://github.com/runelite/runelite) commit: `e30376689bfe344d0cbc0e97cc1ba03a644f9de9` \
+[Makeshift/osrs-wasted-bank-space-tag-tab](https://github.com/Makeshift/osrs-wasted-bank-space-tag-tab) commit: `e08356c58abb44ea34a01ec75f7aafc7e3e91f39` \
+Total item count: 2320 \
 Total item categories: 21
